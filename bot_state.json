@@ -4,11 +4,11 @@
   "intro_sent": true,
   "last_fun_post": "2026-11-20T08:07:56.388308+00:00",
   "last_pick": {
-    "chan": 2,
-    "closer": 0,
-    "header": 0,
-    "hook": 2,
-    "watch": 1
+    "chan": 1,
+    "closer": 3,
+    "header": 4,
+    "hook": 0,
+    "watch": 0
   },
   "seen": [
     "xQYOQzdtIYo",
@@ -42,7 +42,8 @@
     "coKz8V1JaOI",
     "iiznkOw8wMM",
     "fOhHvFmMuHo",
-    "S4M2B-nj_B4"
+    "S4M2B-nj_B4",
+    "v7weBEm-zjo"
   ],
   "update_offset": 19970189
 }
